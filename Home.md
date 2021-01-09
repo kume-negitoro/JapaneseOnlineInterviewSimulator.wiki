@@ -4,4 +4,6 @@ Welcome to the JapaneseOnlineInterviewSimulator wiki!
 - 「一般」の企業
 - 株式会社一般
 
-# 
+# スクリプト（久米田）
+
+# 設定（川崎、斎藤）
