@@ -10,7 +10,7 @@ Welcome to the JapaneseOnlineInterviewSimulator wiki!
 - 面接官はUnitychan
 - 制限時間を設ける
 - 選択式の質問対応
-- 長所、短所を入力させ、ミニゲームをさせる
+- 長所、短所を入力させ、ミニゲームをさせる(できたら)
 
 # タイトル画面
 - 長所と短所と志望動機を選択させる
